@@ -3,75 +3,75 @@
     "attachments" : [
       {
         "configurationName" : "Test Scheme Action",
-        "deviceId" : "E4B6DC26-41F9-4160-89BE-40D30F1ADAD8",
+        "deviceId" : "BA72E163-4CE2-4C73-82DA-B62BCEC3BAC5",
         "deviceName" : "iPad Pro 11-inch (M4)",
-        "exportedFileName" : "D8FA795A-8967-41D6-A09D-2DB9E08E25D5.png",
+        "exportedFileName" : "BBD51EE9-2754-4208-95D0-29D09FAB7920.png",
         "isAssociatedWithFailure" : false,
-        "suggestedHumanReadableName" : "Kana-land-ja_shifts-true_0_0DD3FE81-1FA9-43BD-A3CB-AED3DEE1CA8F.png",
-        "timestamp" : 1796209525.955
+        "suggestedHumanReadableName" : "Kana-land-ja_shifts-true_0_6CC4031E-049E-41D7-8659-33A0436F30C3.png",
+        "timestamp" : 1796210751.819
       },
       {
         "configurationName" : "Test Scheme Action",
-        "deviceId" : "E4B6DC26-41F9-4160-89BE-40D30F1ADAD8",
+        "deviceId" : "BA72E163-4CE2-4C73-82DA-B62BCEC3BAC5",
         "deviceName" : "iPad Pro 11-inch (M4)",
-        "exportedFileName" : "97413F83-1CAD-479F-AA30-61707AD55252.png",
+        "exportedFileName" : "AAE11AAD-50E3-4579-B7E8-FB4AB35E206A.png",
         "isAssociatedWithFailure" : false,
-        "suggestedHumanReadableName" : "Kana-land-ja_shifts-false_0_69080645-A0C5-48F1-9BC8-4B174F278142.png",
-        "timestamp" : 1796209525.943
+        "suggestedHumanReadableName" : "Kana-land-ja_shifts-false_0_5620FC3D-5C35-47D0-97C5-39AF2131AAB0.png",
+        "timestamp" : 1796210751.805
       },
       {
         "configurationName" : "Test Scheme Action",
-        "deviceId" : "E4B6DC26-41F9-4160-89BE-40D30F1ADAD8",
+        "deviceId" : "BA72E163-4CE2-4C73-82DA-B62BCEC3BAC5",
         "deviceName" : "iPad Pro 11-inch (M4)",
-        "exportedFileName" : "3ED951CB-E592-4051-861F-ADC6F382007F.png",
+        "exportedFileName" : "9CB74A09-5D23-4A6B-8A98-E1650F69293F.png",
         "isAssociatedWithFailure" : false,
-        "suggestedHumanReadableName" : "Kana-land-ja-true_0_5E3E5B32-0E0D-4E28-AC5C-E48DC266A545.png",
-        "timestamp" : 1796209525.933
+        "suggestedHumanReadableName" : "Kana-land-ja-true_0_32BD1501-EDA2-4F8F-A027-594826D85C4A.png",
+        "timestamp" : 1796210751.782
       },
       {
         "configurationName" : "Test Scheme Action",
-        "deviceId" : "E4B6DC26-41F9-4160-89BE-40D30F1ADAD8",
+        "deviceId" : "BA72E163-4CE2-4C73-82DA-B62BCEC3BAC5",
         "deviceName" : "iPad Pro 11-inch (M4)",
-        "exportedFileName" : "B5F1110B-1120-4FF8-8D84-35161FDB57E8.png",
+        "exportedFileName" : "85B7295F-AA32-4C47-9CE4-FDCCE4FD8153.png",
         "isAssociatedWithFailure" : false,
-        "suggestedHumanReadableName" : "Kana-land-ja-false_0_82B5C085-59A5-428B-8CA5-8A1C78BB1F34.png",
-        "timestamp" : 1796209525.923
+        "suggestedHumanReadableName" : "Kana-land-ja-false_0_A1987DE7-2583-4F51-9113-40DE19B5AC40.png",
+        "timestamp" : 1796210751.765
       },
       {
         "configurationName" : "Test Scheme Action",
-        "deviceId" : "E4B6DC26-41F9-4160-89BE-40D30F1ADAD8",
+        "deviceId" : "BA72E163-4CE2-4C73-82DA-B62BCEC3BAC5",
         "deviceName" : "iPad Pro 11-inch (M4)",
-        "exportedFileName" : "5EC893AB-226B-4E1F-B454-A245CCE1040D.png",
+        "exportedFileName" : "7B9A38C5-0306-4499-BE11-18A9D3A06EC7.png",
         "isAssociatedWithFailure" : false,
-        "suggestedHumanReadableName" : "Kana-port-ja_shifts-true_0_154E860A-A0DE-401A-B7A2-6C6126D51B9E.png",
-        "timestamp" : 1796209525.913
+        "suggestedHumanReadableName" : "Kana-port-ja_shifts-true_0_1D69DC21-A3EC-48F3-B833-C6205236423F.png",
+        "timestamp" : 1796210751.75
       },
       {
         "configurationName" : "Test Scheme Action",
-        "deviceId" : "E4B6DC26-41F9-4160-89BE-40D30F1ADAD8",
+        "deviceId" : "BA72E163-4CE2-4C73-82DA-B62BCEC3BAC5",
         "deviceName" : "iPad Pro 11-inch (M4)",
-        "exportedFileName" : "74AA1104-2336-45C8-A8E9-ED2C75668B69.png",
+        "exportedFileName" : "5A8ACA33-EABE-4693-9316-EA3A831B6D3D.png",
         "isAssociatedWithFailure" : false,
-        "suggestedHumanReadableName" : "Kana-port-ja_shifts-false_0_33C682F6-A51B-42C4-AEB6-6B5573138C99.png",
-        "timestamp" : 1796209525.904
+        "suggestedHumanReadableName" : "Kana-port-ja_shifts-false_0_9A94B0DC-698B-429C-AE66-34FF642B7BE2.png",
+        "timestamp" : 1796210751.734
       },
       {
         "configurationName" : "Test Scheme Action",
-        "deviceId" : "E4B6DC26-41F9-4160-89BE-40D30F1ADAD8",
+        "deviceId" : "BA72E163-4CE2-4C73-82DA-B62BCEC3BAC5",
         "deviceName" : "iPad Pro 11-inch (M4)",
-        "exportedFileName" : "C9465FF1-F170-4BEF-8F2F-13432CC8AAF6.png",
+        "exportedFileName" : "F8B42D74-CCE4-4326-A216-949E40551A09.png",
         "isAssociatedWithFailure" : false,
-        "suggestedHumanReadableName" : "Kana-port-ja-true_0_C4DB271C-FBCE-4F5A-AAC2-6525C05117E3.png",
-        "timestamp" : 1796209525.893
+        "suggestedHumanReadableName" : "Kana-port-ja-true_0_C9FA8D5B-2BF1-41BD-B082-52E6F7961979.png",
+        "timestamp" : 1796210751.713
       },
       {
         "configurationName" : "Test Scheme Action",
-        "deviceId" : "E4B6DC26-41F9-4160-89BE-40D30F1ADAD8",
+        "deviceId" : "BA72E163-4CE2-4C73-82DA-B62BCEC3BAC5",
         "deviceName" : "iPad Pro 11-inch (M4)",
-        "exportedFileName" : "68818BBC-CE47-482D-A4E6-B0AF387573EA.png",
+        "exportedFileName" : "B9DDF60B-91E5-4EEC-8CEE-1A52822C6576.png",
         "isAssociatedWithFailure" : false,
-        "suggestedHumanReadableName" : "Kana-port-ja-false_0_04343541-6275-41E2-8BF5-A2F0BB54F0D0.png",
-        "timestamp" : 1796209525.878
+        "suggestedHumanReadableName" : "Kana-port-ja-false_0_FE24D1AA-F583-4773-97F1-8B54F00D01E0.png",
+        "timestamp" : 1796210751.69
       }
     ],
     "testIdentifier" : "BDIGIFTests/testJapaneseTextIsActuallyDrawnFromINIInBothRenderers()",
