@@ -1,4 +1,4 @@
-name: Build and verify To.Mina 0.1.79 one-tap apply to Baidu input
+name: Build and verify To.Mina 0.1.79 one-tap apply to Baidu input and GIF under the top bar
 on:
   push:
     branches: [claude/to-mina-ipa-apk-xgyeug]
@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Verify sanitized input and generate project
         run: |
-          echo 'b06d65aaf038e1f95955789d16fcd8b664cd04a410cf35e6f40afdec865ee3a0  ToMina-iOS-free-build-0.1.79.zip' | shasum -a 256 -c -
+          echo '0d6be0c6f1f991a9ea7c2cd2dd2e096ff867d1d426e4f3d7a36f878a8970c996  ToMina-iOS-free-build-0.1.79.zip' | shasum -a 256 -c -
           unzip -q ToMina-iOS-free-build-0.1.79.zip -d source
           brew install xcodegen
           cd source
