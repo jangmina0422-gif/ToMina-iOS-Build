@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Verify sanitized input and generate project
         run: |
-          echo '0adfbde55dd75217a9473fc9c4b6538f4860d6d01c520eade5bd0dbb9ffd1256  ToMina-iOS-free-build-0.1.85.zip' | shasum -a 256 -c -
+          echo '1497a7914dacb724719204d92b23f6b7885d37994a16b38c654d32beb6b5cb13  ToMina-iOS-free-build-0.1.85.zip' | shasum -a 256 -c -
           unzip -q ToMina-iOS-free-build-0.1.85.zip -d source
           brew install xcodegen
           cd source
