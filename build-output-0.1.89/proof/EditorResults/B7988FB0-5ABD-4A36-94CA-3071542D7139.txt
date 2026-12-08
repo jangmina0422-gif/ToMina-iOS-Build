@@ -1,0 +1,37 @@
+Application, 0x105c6f3a0, pid: 26096, label: 'To.Mina' <App element pid: 26096>
+  Window (Main), 0x105c6d050, {{0.0, 0.0}, {834.0, 1210.0}} <AX element pid: 26096, elementOrHash.elementID: 4324489072.4>
+    Other, 0x105c70480, {{0.0, 0.0}, {834.0, 1210.0}} <AX element pid: 26096, elementOrHash.elementID: 4325414256.5>
+      Other, 0x105c6de10, {{0.0, 0.0}, {834.0, 1210.0}} <AX element pid: 26096, elementOrHash.elementID: 4325392512.6>
+        Other, 0x105c641f0, {{0.0, 0.0}, {834.0, 1210.0}} <AX element pid: 26096, elementOrHash.elementID: 4325413744.7>
+          Other, 0x105c611a0, {{0.0, 0.0}, {834.0, 1210.0}} <AX element pid: 26096, elementOrHash.elementID: 4324901984.8>
+            Other, 0x105c63b20, {{0.0, 0.0}, {834.0, 1210.0}} <AX element pid: 26096, elementOrHash.elementID: 105553169814368.9>
+              StaticText, 0x105c70110, {{24.0, 40.0}, {123.5, 26.5}}, label: 'To.Mina' <AX element pid: 26096, elementOrHash.elementID: 105553169810528.10>
+              Button, 0x105c653e0, {{688.5, 40.5}, {42.0, 26.0}}, identifier: 'editor.effects', label: '动效', value: 已关闭 <AX element pid: 26096, elementOrHash.elementID: 105553169810848.11>
+              Button, 0x105c6e540, {{738.5, 40.5}, {42.0, 26.0}}, identifier: 'editor.floating', label: '漂浮', value: 已关闭 <AX element pid: 26096, elementOrHash.elementID: 105553169811008.12>
+              Button, 0x105c66cf0, {{788.5, 40.5}, {21.5, 26.0}}, label: '⋮' <AX element pid: 26096, elementOrHash.elementID: 105553169811648.13>
+                Button, 0x105c6e1b0, {{788.5, 40.5}, {21.5, 26.0}} <AX element pid: 26096, elementOrHash.elementID: 4325003712.21>
+                  Other, 0x105c6a060, {{788.5, 40.5}, {21.5, 26.0}} <AX element pid: 26096, elementOrHash.elementID: 105553169811488.30>
+                    StaticText, 0x105c61510, {{788.5, 40.5}, {21.5, 26.0}}, label: '⋮' <AX element pid: 26096, elementOrHash.elementID: 105553169811328.36>
+              Button, 0x105c629b0, {{25.5, 82.5}, {115.5, 17.0}}, label: '包内文件夹：combined.bds' <AX element pid: 26096, elementOrHash.elementID: 105553169812288.14>
+                Image, 0x105c62660, {{25.5, 84.5}, {16.0, 13.0}}, identifier: 'folder', label: 'Move' <AX element pid: 26096, elementOrHash.elementID: 105553169811808.22>
+                StaticText, 0x105c61880, {{49.0, 82.5}, {92.0, 17.0}}, label: 'combined.bds' <AX element pid: 26096, elementOrHash.elementID: 105553169812128.23>
+              StaticText, 0x105c62d40, {{644.0, 83.8}, {66.0, 14.5}}, label: '1080 × 640' <AX element pid: 26096, elementOrHash.elementID: 105553169812448.15>
+              Button, 0x105c61f60, {{718.0, 78.0}, {42.0, 26.0}}, label: '适配' <AX element pid: 26096, elementOrHash.elementID: 105553169812608.16>
+              Button, 0x105c622d0, {{768.0, 78.0}, {42.0, 26.0}}, label: '保存' <AX element pid: 26096, elementOrHash.elementID: 105553169812768.17>
+              Other, 0x105c6f6e0, {{14.0, 128.5}, {806.0, 320.0}}, identifier: 'editor.preview', label: '顶栏与键盘预览', value: py_26 · cand1.cnd <AX element pid: 26096, elementOrHash.elementID: 105553169812928.18>
+              ScrollView, 0x105c71590, {{10.0, 463.5}, {814.0, 24.0}} <AX element pid: 26096, elementOrHash.elementID: 4337757696.19>
+                Other, 0x105c673a0, {{10.0, 463.5}, {814.0, 14.5}} <AX element pid: 26096, elementOrHash.elementID: 4325003200.24>
+                  StaticText, 0x105c67a60, {{10.0, 463.5}, {78.0, 14.5}}, label: 'port/py_26.ini' <AX element pid: 26096, elementOrHash.elementID: 105553169813088.31>
+                Other, 0x105c6a740, {{791.0, 463.5}, {30.0, 24.0}}, label: 'Vertical scroll bar, 1 page', value: 0% <AX element pid: 26096, elementOrHash.elementID: 4324441072.25>
+                  Other, 0x105c6b830, {{818.0, 472.5}, {3.0, 12.0}} <AX element pid: 26096, elementOrHash.elementID: 4324687152.32>
+                Other, 0x105c6aac0, {{791.0, 463.5}, {30.0, 24.0}}, label: 'Vertical scroll bar, 1 page', value: 0% <AX element pid: 26096, elementOrHash.elementID: 4324441072.25>
+                  Other, 0x105c71fe0, {{818.0, 472.5}, {3.0, 12.0}} <AX element pid: 26096, elementOrHash.elementID: 4324687152.32>
+              TextView, 0x105c726c0, {{18.0, 503.5}, {798.0, 662.5}}, label: '配置源码', value: [INPUT]
+[CAND]
+[PA... <AX element pid: 26096, elementOrHash.elementID: 4304175104.20>
+                StaticText, 0x105c73110, {{18.0, 503.5}, {798.0, 26.0}}, identifier: 'source.linePosition', label: '  第 1 行 / 共 205 行' <AX element pid: 26096, elementOrHash.elementID: 4302833056.26>
+                StaticText, 0x105c72a50, {{18.0, 503.5}, {798.0, 26.0}}, identifier: 'source.linePosition', label: '  第 1 行 / 共 205 行' <AX element pid: 26096, elementOrHash.elementID: 4302833056.26>
+                Other, 0x105c734a0, {{783.0, 503.5}, {30.0, 662.5}}, label: 'Vertical scroll bar, 5 pages', value: 0% <AX element pid: 26096, elementOrHash.elementID: 4325043536.27>
+                  Other, 0x105c6ec50, {{810.0, 506.5}, {3.0, 139.0}} <AX element pid: 26096, elementOrHash.elementID: 4325043968.33>
+                Other, 0x105c6ae10, {{18.0, 1133.0}, {798.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0% <AX element pid: 26096, elementOrHash.elementID: 4325044896.28>
+                  Other, 0x105c70b80, {{21.0, 1160.0}, {789.0, 3.0}} <AX element pid: 26096, elementOrHash.elementID: 4325045328.34>
