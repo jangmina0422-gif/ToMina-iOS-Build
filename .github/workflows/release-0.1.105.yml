@@ -1,4 +1,4 @@
-name: Build and verify To.Mina 0.1.105 custom panel: optional key, empty INI
+name: Build and verify To.Mina 0.1.105 custom panel optional key and empty INI
 on:
   push:
     branches: [claude/to-mina-ipa-apk-xgyeug]
