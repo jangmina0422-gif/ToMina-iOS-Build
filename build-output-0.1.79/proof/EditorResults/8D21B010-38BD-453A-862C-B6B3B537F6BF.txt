@@ -1,0 +1,29 @@
+Attributes: Button, 0x105754750, {{inf, inf}, {0.0, 0.0}}, identifier: 'singleGIF.compile', label: '应用为背景', Disabled
+Element subtree:
+ →Button, 0x105754750, {{inf, inf}, {0.0, 0.0}}, identifier: 'singleGIF.compile', label: '应用为背景', Disabled
+Path to element:
+ →Application, 0x105790450, pid: 36158, label: 'To.Mina'
+  ↳Window (Main), 0x10575c2e0, {{inf, inf}, {0.0, 0.0}}
+   ↳Other, 0x105762230, {{inf, inf}, {0.0, 0.0}}
+    ↳Other, 0x105760b70, {{inf, inf}, {0.0, 0.0}}
+     ↳Other, 0x105759900, {{inf, inf}, {0.0, 0.0}}
+      ↳Other, 0x105757a50, {{inf, inf}, {0.0, 0.0}}
+       ↳Other, 0x10575fd20, {{inf, inf}, {0.0, 0.0}}
+        ↳Other, 0x105757db0, {{inf, inf}, {0.0, 0.0}}
+         ↳Other, 0x10575de40, {{inf, inf}, {0.0, 0.0}}
+          ↳Other, 0x10575adc0, {{inf, inf}, {0.0, 0.0}}
+           ↳Other, 0x105762900, {{inf, inf}, {0.0, 0.0}}
+            ↳Other, 0x105761440, {{inf, inf}, {0.0, 0.0}}
+             ↳Other, 0x1057543d0, {{inf, inf}, {0.0, 0.0}}
+              ↳Other, 0x105759250, {{inf, inf}, {0.0, 0.0}}
+               ↳Other, 0x10575a340, {{inf, inf}, {0.0, 0.0}}
+                ↳CollectionView, 0x105761ed0, {{inf, inf}, {0.0, 0.0}}
+                 ↳Cell, 0x10575f640, {{inf, inf}, {0.0, 0.0}}
+                  ↳Other, 0x105752d70, {{inf, inf}, {0.0, 0.0}}
+                   ↳Other, 0x10575e870, {{inf, inf}, {0.0, 0.0}}
+                    ↳Other, 0x10575c9d0, {{inf, inf}, {0.0, 0.0}}
+                     ↳Button, 0x105754750, {{inf, inf}, {0.0, 0.0}}, identifier: 'singleGIF.compile', label: '应用为背景', Disabled
+Query chain:
+ →Find: Target Application 'com.mina.tomina'
+  ↪︎Find: Descendants matching type Button
+    ↪︎Find: Elements matching predicate '"singleGIF.compile" IN identifiers'
