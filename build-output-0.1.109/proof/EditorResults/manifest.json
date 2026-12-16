@@ -1,0 +1,317 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "7632B535-3A76-42E1-BD25-4A78E4D8A1AE.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "New-CSS-style-field-in-source_0_1D87A514-777E-4563-8BB9-BCC30EEEEBFB.png",
+        "timestamp" : 1797398712.92
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "0C02A3A5-5453-445E-A89F-38C9A2073C17.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "KEY-field-appended-to-source_0_7D388EFC-AFFD-4126-B3D6-76ADFC137817.png",
+        "timestamp" : 1797398682.909
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "16D7BC17-FAF5-4B9E-871F-ECF6566EC3FE.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "KEY-field-insertion-options_0_03F7A78F-D8EE-4497-B368-B364A9D22A1B.png",
+        "timestamp" : 1797398679.717
+      }
+    ],
+    "testIdentifier" : "EditorControlsUITests/testAddKeyAndNewCSSStyleFieldsInSource()",
+    "testIdentifierURL" : "test://com.apple.xcode/ToMina/ToMinaUITests/EditorControlsUITests/testAddKeyAndNewCSSStyleFieldsInSource"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "9C66EB71-1827-43C0-BF46-37BD36AB9F9F.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Archive-folder-actions-with-gaps_0_A164541F-5D2E-45F4-8EB5-CE2D3EE7B606.png",
+        "timestamp" : 1797398723.482
+      }
+    ],
+    "testIdentifier" : "EditorControlsUITests/testArchiveFolderActionsHaveSpacingAndStayInsideSheet()",
+    "testIdentifierURL" : "test://com.apple.xcode/ToMina/ToMinaUITests/EditorControlsUITests/testArchiveFolderActionsHaveSpacingAndStayInsideSheet"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "B29EF9FC-87BC-4B36-8A6A-894344117EC3.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "CSS-cleanup-from-toolbox_0_7847A74B-C63C-4611-AC33-600CEC045E5E.png",
+        "timestamp" : 1797398741.7
+      }
+    ],
+    "testIdentifier" : "EditorControlsUITests/testCSSCleanupFromToolboxClosesSheetKeepsStylesAndSupportsUndo()",
+    "testIdentifierURL" : "test://com.apple.xcode/ToMina/ToMinaUITests/EditorControlsUITests/testCSSCleanupFromToolboxClosesSheetKeepsStylesAndSupportsUndo"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "ED5C3E75-1E13-445A-BB1B-CD68E8779AF2.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Floating-controls-equal-size_0_64366C2C-915E-4088-8659-3DE0A7D671E1.png",
+        "timestamp" : 1797398768.089
+      }
+    ],
+    "testIdentifier" : "EditorControlsUITests/testFloatingButtonsHaveEqualFramesIncludingMenuAndPauseState()",
+    "testIdentifierURL" : "test://com.apple.xcode/ToMina/ToMinaUITests/EditorControlsUITests/testFloatingButtonsHaveEqualFramesIncludingMenuAndPauseState"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "C28A3CC5-BE3C-4535-A2C5-284E67F9590F.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Half-BDA-explains-INI-BDI_0_02222761-A2D2-4260-8360-A6B78E141446.png",
+        "timestamp" : 1797398842.846
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "8DD37CEB-2A83-43D8-9667-EFEF89E35D84.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Half-BDA-explains-INI-BDS_0_34EDCF33-3C9C-4DC3-84CB-37A3644D1F66.png",
+        "timestamp" : 1797398792.671
+      }
+    ],
+    "testIdentifier" : "EditorControlsUITests/testHalfBdaToolExplainsOrdinaryBdsAndBdi()",
+    "testIdentifierURL" : "test://com.apple.xcode/ToMina/ToMinaUITests/EditorControlsUITests/testHalfBdaToolExplainsOrdinaryBdsAndBdi"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "78E6B2CA-E329-4B8C-A137-B7F1628E4634.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Version-only-in-menu_0_FEA28454-F788-419B-827C-A9166CA5FCA1.png",
+        "timestamp" : 1797398898.31
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "3EBDCD09-8604-40C1-AB96-5AFB6B5B3E67.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Search-keeps-caret-while-editing_0_A3CB673D-F7D2-4DF3-9065-0CE542F2F1DC.png",
+        "timestamp" : 1797398895.205
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "41AFFA33-F498-4A6F-BDBB-C69F569B916C.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Landscape-search-left-preview-right-editor_0_D94CCB92-E746-4B83-81D8-A9A07D50DAD7.png",
+        "timestamp" : 1797398872.829
+      }
+    ],
+    "testIdentifier" : "EditorControlsUITests/testLandscapeSearchAndMenuVersion()",
+    "testIdentifierURL" : "test://com.apple.xcode/ToMina/ToMinaUITests/EditorControlsUITests/testLandscapeSearchAndMenuVersion"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "F25A03C4-EC46-4692-95B2-1D232CDEE3BF.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Landscape-source-expanded-with-compact-details_0_9D9C729F-3038-4442-8131-29778E467FFE.png",
+        "timestamp" : 1797398937.881
+      }
+    ],
+    "testIdentifier" : "EditorControlsUITests/testLandscapeSourcePaneUsesHeightWithoutBlankDetailsBlock()",
+    "testIdentifierURL" : "test://com.apple.xcode/ToMina/ToMinaUITests/EditorControlsUITests/testLandscapeSourcePaneUsesHeightWithoutBlankDetailsBlock"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "7195A394-4743-4485-87B1-F6E0AB740951.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Toolbox-consolidated-editor-actions_0_FC14E0DA-10BB-435D-953B-C778F1453A0F.png",
+        "timestamp" : 1797398961.23
+      }
+    ],
+    "testIdentifier" : "EditorControlsUITests/testModesMoveToHeaderAndToolboxHasOneCleanup()",
+    "testIdentifierURL" : "test://com.apple.xcode/ToMina/ToMinaUITests/EditorControlsUITests/testModesMoveToHeaderAndToolboxHasOneCleanup"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "BF30C29D-5EFC-487E-B5A9-43E41DAC8A0A.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Package-check-report_0_5FF269BA-932D-42CD-B8F8-AD4DB9B27E79.png",
+        "timestamp" : 1797398989.436
+      }
+    ],
+    "testIdentifier" : "EditorControlsUITests/testPackageCheckScansWholeProjectAndCopiesReport()",
+    "testIdentifierURL" : "test://com.apple.xcode/ToMina/ToMinaUITests/EditorControlsUITests/testPackageCheckScansWholeProjectAndCopiesReport"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "FE144939-17B7-42B9-A5E3-D1DEC3D2D6BB.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Portrait-source-expanded-with-compact-details_0_5FF84E6B-790C-49F7-95CA-F98D524F9829.png",
+        "timestamp" : 1797398997.322
+      }
+    ],
+    "testIdentifier" : "EditorControlsUITests/testPortraitSourcePaneCompactsDetailsAboveEditor()",
+    "testIdentifierURL" : "test://com.apple.xcode/ToMina/ToMinaUITests/EditorControlsUITests/testPortraitSourcePaneCompactsDetailsAboveEditor"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "A86395C6-AC30-44CF-8951-9364D156EDF6.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Landscape-fixed-preview-with-keyboard_0_4A2ADEA9-1592-4043-AD5E-95353666AD0F.png",
+        "timestamp" : 1797399046.987
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "8172917C-B463-4698-A442-CC3CB3307721.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Portrait-fixed-preview-with-keyboard_0_386CDCDF-BCC2-47F5-A044-ABD03A2700EE.png",
+        "timestamp" : 1797399026.123
+      }
+    ],
+    "testIdentifier" : "EditorControlsUITests/testPreviewAndSourceFramesStayFixedAcrossKeyboardAndRotation()",
+    "testIdentifierURL" : "test://com.apple.xcode/ToMina/ToMinaUITests/EditorControlsUITests/testPreviewAndSourceFramesStayFixedAcrossKeyboardAndRotation"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "0FBA1BA9-B8DF-4F7F-8EB4-82C575E660E9.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Single-GIF-applied-without-export_0_CBFDA842-18B7-4E16-B4D2-C4D5C6BF7FC5.png",
+        "timestamp" : 1797399077.357
+      }
+    ],
+    "testIdentifier" : "EditorControlsUITests/testSingleGIFAppliesToPreviewWithoutOpeningExport()",
+    "testIdentifierURL" : "test://com.apple.xcode/ToMina/ToMinaUITests/EditorControlsUITests/testSingleGIFAppliesToPreviewWithoutOpeningExport"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "9215E306-723F-4688-8941-32C491C94EDE.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Single-GIF-current-INI-size-before-picker_0_39D7ED34-05F5-4BA1-9F24-218F6674359D.png",
+        "timestamp" : 1797399099.088
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "060D19DC-9406-4333-A660-2598349F6CCC.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Single-GIF-toolbox-settings_0_BD0C4A88-501C-4159-8EC8-4B08C6C195A8.png",
+        "timestamp" : 1797399097.143
+      }
+    ],
+    "testIdentifier" : "EditorControlsUITests/testSingleGIFToolOpensAndRequiresBackgroundSelection()",
+    "testIdentifierURL" : "test://com.apple.xcode/ToMina/ToMinaUITests/EditorControlsUITests/testSingleGIFToolOpensAndRequiresBackgroundSelection"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "971CF292-B629-422C-B88F-02CA22E23B95.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Plaintext-copy-in-toolbox_0_92040451-342A-4E68-9A4D-1C0273E7CD4B.png",
+        "timestamp" : 1797399137.625
+      }
+    ],
+    "testIdentifier" : "EditorControlsUITests/testSourceOpensDirectlyAndPlaintextLivesInToolbox()",
+    "testIdentifierURL" : "test://com.apple.xcode/ToMina/ToMinaUITests/EditorControlsUITests/testSourceOpensDirectlyAndPlaintextLivesInToolbox"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "CD418726-F923-473C-B704-7D375D7453AE.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Renumber-panel_0_C24AFEFF-750F-41F4-856C-71DB38059F4F.png",
+        "timestamp" : 1797399236.417
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "A6B6E5B5-CD26-43F7-864A-5C70D182EA59.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Style-generator_0_45E4AE54-21D7-4BC3-AD76-738621D1BA11.png",
+        "timestamp" : 1797399200.797
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "25BC0980-35C8-4D34-A100-34B8096F5C75.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Tool-window-collapsed_0_36E03417-0F02-4B8C-AD93-9B8452258495.png",
+        "timestamp" : 1797399165.047
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "deviceName" : "iPad Pro 11-inch (M4)",
+        "exportedFileName" : "6B645223-90FF-4D33-B619-6DC893235B67.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Tool-window_0_8FACFB31-F695-4222-B8AE-4C6FB79B4398.png",
+        "timestamp" : 1797399158.887
+      }
+    ],
+    "testIdentifier" : "EditorControlsUITests/testStyleToolsRenumberAndGenerate()",
+    "testIdentifierURL" : "test://com.apple.xcode/ToMina/ToMinaUITests/EditorControlsUITests/testStyleToolsRenumberAndGenerate"
+  }
+]
