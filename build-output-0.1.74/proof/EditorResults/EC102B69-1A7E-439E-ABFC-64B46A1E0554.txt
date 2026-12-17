@@ -1,0 +1,90 @@
+Application, 0x102e6f310, pid: 31310, label: 'To.Mina' <App element pid: 31310>
+  Window (Main), 0x102e6c4d0, {{0.0, 0.0}, {834.0, 1210.0}} <AX element pid: 31310, elementOrHash.elementID: 4306715616.4>
+    Other, 0x102e6b830, {{0.0, 0.0}, {834.0, 1210.0}} <AX element pid: 31310, elementOrHash.elementID: 4306864016.39>
+    Other, 0x102e70460, {{0.0, 0.0}, {834.0, 1210.0}} <AX element pid: 31310, elementOrHash.elementID: 4307712944.5>
+      Other, 0x102e71950, {{0.0, 0.0}, {834.0, 1210.0}} <AX element pid: 31310, elementOrHash.elementID: 4305528496.6>
+        Other, 0x102e6cbd0, {{0.0, 0.0}, {834.0, 1210.0}} <AX element pid: 31310, elementOrHash.elementID: 4305685152.7>
+          Other, 0x102e73f40, {{0.0, 0.0}, {834.0, 1210.0}} <AX element pid: 31310, elementOrHash.elementID: 4305719328.8>
+            Other, 0x102e72710, {{0.0, 0.0}, {834.0, 1210.0}} <AX element pid: 31310, elementOrHash.elementID: 105553169805344.9>
+              StaticText, 0x102e6a6a0, {{14.0, 34.0}, {83.5, 27.5}}, label: 'To.Mina' <AX element pid: 31310, elementOrHash.elementID: 105553169793184.10>
+              Button, 0x102e70ee0, {{698.5, 35.0}, {42.0, 26.0}}, identifier: 'editor.effects', label: '动效', value: 已关闭 <AX element pid: 31310, elementOrHash.elementID: 105553169801824.11>
+              Button, 0x102e70b50, {{748.5, 35.0}, {42.0, 26.0}}, identifier: 'editor.floating', label: '漂浮', value: 已关闭 <AX element pid: 31310, elementOrHash.elementID: 105553169801984.12>
+              Button, 0x102e6c850, {{798.5, 35.0}, {21.5, 26.0}}, label: '⋮' <AX element pid: 31310, elementOrHash.elementID: 105553169802624.13>
+                Button, 0x102e6aa10, {{798.5, 35.0}, {21.5, 26.0}} <AX element pid: 31310, elementOrHash.elementID: 4305753440.21>
+                  Other, 0x102e742d0, {{798.5, 35.0}, {21.5, 26.0}} <AX element pid: 31310, elementOrHash.elementID: 105553169802464.30>
+                    StaticText, 0x102e5d8e0, {{806.5, 40.0}, {5.5, 16.0}}, label: '⋮' <AX element pid: 31310, elementOrHash.elementID: 105553169802304.37>
+              Button, 0x102e6b130, {{15.5, 77.5}, {104.5, 17.0}}, label: '包内文件夹：controls.bds' <AX element pid: 31310, elementOrHash.elementID: 105553169803584.14>
+                Image, 0x102e69400, {{15.5, 79.5}, {16.0, 13.0}}, identifier: 'folder', label: 'Move' <AX element pid: 31310, elementOrHash.elementID: 105553169802784.22>
+                StaticText, 0x102e72e10, {{39.0, 77.5}, {81.0, 17.0}}, label: 'controls.bds' <AX element pid: 31310, elementOrHash.elementID: 105553169802944.23>
+              StaticText, 0x102e6bbc0, {{662.5, 78.8}, {57.5, 14.5}}, label: '240 × 120' <AX element pid: 31310, elementOrHash.elementID: 105553169803744.15>
+              Button, 0x102e6ec10, {{728.0, 73.0}, {42.0, 26.0}}, label: '适配' <AX element pid: 31310, elementOrHash.elementID: 105553169803424.16>
+              Button, 0x102e73160, {{778.0, 73.0}, {42.0, 26.0}}, label: '保存' <AX element pid: 31310, elementOrHash.elementID: 105553169804064.17>
+              Other, 0x102e72a80, {{0.0, 108.5}, {834.0, 320.0}}, identifier: 'editor.preview', label: '键盘预览', value: py_26 <AX element pid: 31310, elementOrHash.elementID: 105553169804224.18>
+              ScrollView, 0x102e71270, {{14.0, 432.5}, {806.0, 44.0}} <AX element pid: 31310, elementOrHash.elementID: 4346782208.19>
+                Other, 0x102e700f0, {{14.0, 432.5}, {806.0, 37.0}} <AX element pid: 31310, elementOrHash.elementID: 4305847552.24>
+                  StaticText, 0x102e671e0, {{14.0, 432.5}, {196.0, 14.5}}, label: '布局线框 · 当前配置未找到 CSS 样式' <AX element pid: 31310, elementOrHash.elementID: 105553169804384.31>
+                  StaticText, 0x102e6cf60, {{14.0, 455.0}, {78.0, 14.5}}, label: 'port/py_26.ini' <AX element pid: 31310, elementOrHash.elementID: 105553169800544.32>
+                Other, 0x102e681d0, {{787.0, 432.5}, {30.0, 44.0}}, label: 'Vertical scroll bar, 1 page', value: 0% <AX element pid: 31310, elementOrHash.elementID: 4307135952.25>
+                  Other, 0x102e6f9c0, {{814.0, 466.5}, {3.0, 7.0}} <AX element pid: 31310, elementOrHash.elementID: 4306684832.33>
+                Other, 0x102e73bf0, {{787.0, 432.5}, {30.0, 44.0}}, label: 'Vertical scroll bar, 1 page', value: 0% <AX element pid: 31310, elementOrHash.elementID: 4307135952.25>
+                  Other, 0x102e734f0, {{814.0, 466.5}, {3.0, 7.0}} <AX element pid: 31310, elementOrHash.elementID: 4306684832.33>
+              TextView, 0x102e6b4b0, {{22.0, 492.5}, {790.0, 678.5}}, label: '配置源码', value: [PANEL]
+SIZE=240,1... <AX element pid: 31310, elementOrHash.elementID: 4346800640.20>
+                StaticText, 0x102e6e8a0, {{22.0, 492.5}, {790.0, 26.0}}, identifier: 'source.linePosition', label: '  第 1 行 / 共 12 行' <AX element pid: 31310, elementOrHash.elementID: 4308024800.26>
+                StaticText, 0x102e6ada0, {{22.0, 492.5}, {790.0, 26.0}}, identifier: 'source.linePosition', label: '  第 1 行 / 共 12 行' <AX element pid: 31310, elementOrHash.elementID: 4308024800.26>
+                Other, 0x102e749a0, {{779.0, 492.5}, {30.0, 678.5}}, label: 'Vertical scroll bar, 1 page', value: 0% <AX element pid: 31310, elementOrHash.elementID: 4307266352.27>
+                  Other, 0x102e707c0, {{806.0, 923.0}, {3.0, 245.0}} <AX element pid: 31310, elementOrHash.elementID: 4306785040.34>
+                Other, 0x102e6d2f0, {{22.0, 1138.0}, {790.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0% <AX element pid: 31310, elementOrHash.elementID: 4307056208.28>
+                  Other, 0x102e72380, {{25.0, 1165.0}, {784.0, 3.0}} <AX element pid: 31310, elementOrHash.elementID: 4306825616.35>
+    Other, 0x102e71cc0, {{0.0, 0.0}, {834.0, 1210.0}} <AX element pid: 31310, elementOrHash.elementID: 4307241568.40>
+      Other, 0x102e6a320, {{-834.0, -1210.0}, {2502.0, 3630.0}} <AX element pid: 31310, elementOrHash.elementID: 4305980880.41>
+      Other, 0x102e688d0, {{0.0, 0.0}, {834.0, 1210.0}} <AX element pid: 31310, elementOrHash.elementID: 4306845792.42>
+        Other, 0x102e6c150, {{576.0, 70.5}, {250.0, 366.5}} <AX element pid: 31310, elementOrHash.elementID: 4307237920.43>
+          Other, 0x102e73880, {{576.0, 70.5}, {250.0, 366.5}} <AX element pid: 31310, elementOrHash.elementID: 4307260992.44>
+            Image, 0x102e765e0, {{426.0, -79.5}, {550.0, 666.5}} <AX element pid: 31310, elementOrHash.elementID: 4306000832.45>
+            Other, 0x102e777f0, {{576.0, 70.5}, {250.0, 366.5}} <AX element pid: 31310, elementOrHash.elementID: 4306807216.46>
+              Other, 0x102e6e550, {{576.0, 70.5}, {250.0, 366.5}} <AX element pid: 31310, elementOrHash.elementID: 4307114592.47>
+                Other, 0x102e6d690, {{576.0, 70.5}, {250.0, 366.5}} <AX element pid: 31310, elementOrHash.elementID: 4307238512.49>
+              CollectionView, 0x102e774a0, {{576.0, 70.5}, {250.0, 1210.0}} <AX element pid: 31310, elementOrHash.elementID: 4337017856.48>
+                Cell, 0x102e68550, {{576.0, 70.5}, {250.0, 43.5}} <AX element pid: 31310, elementOrHash.elementID: 4305897008.50>
+                  Button, 0x102e77b50, {{576.0, 70.5}, {250.0, 43.5}}, label: '导入' <AX element pid: 31310, elementOrHash.elementID: 4305766640.38>
+                Other, 0x102e69f90, {{576.0, 114.0}, {250.0, 8.0}} <AX element pid: 31310, elementOrHash.elementID: 4306108080.51>
+                Cell, 0x102e77110, {{576.0, 122.0}, {250.0, 43.5}} <AX element pid: 31310, elementOrHash.elementID: 4306039040.52>
+                  Button, 0x102e74640, {{576.0, 122.0}, {250.0, 43.5}}, label: '自动', Selected <AX element pid: 31310, elementOrHash.elementID: 4306039952.67>
+                    Image, 0x102e74d00, {{587.0, 137.0}, {15.0, 14.0}}, identifier: 'checkmark', label: 'selected' <AX element pid: 31310, elementOrHash.elementID: 4306040496.81>
+                Other, 0x102e75090, {{576.0, 165.5}, {250.0, 0.5}} <AX element pid: 31310, elementOrHash.elementID: 4306119280.53>
+                  Other, 0x102e78210, {{576.0, 165.5}, {250.0, 0.5}} <AX element pid: 31310, elementOrHash.elementID: 4306119840.68>
+                    Other, 0x102e78580, {{576.0, 165.5}, {250.0, 0.5}} <AX element pid: 31310, elementOrHash.elementID: 4306120352.82>
+                Cell, 0x102e77eb0, {{576.0, 166.0}, {250.0, 43.5}} <AX element pid: 31310, elementOrHash.elementID: 4306042384.54>
+                  Button, 0x102e75b90, {{576.0, 166.0}, {250.0, 43.5}}, label: '兼容复制' <AX element pid: 31310, elementOrHash.elementID: 4306051552.69>
+                Other, 0x102e788d0, {{576.0, 209.5}, {250.0, 0.5}} <AX element pid: 31310, elementOrHash.elementID: 4306121136.55>
+                  Other, 0x102e75f10, {{576.0, 209.5}, {250.0, 0.5}} <AX element pid: 31310, elementOrHash.elementID: 4306121648.70>
+                    Other, 0x102e78fc0, {{576.0, 209.5}, {250.0, 0.5}} <AX element pid: 31310, elementOrHash.elementID: 4306122160.83>
+                Cell, 0x102e79a10, {{576.0, 210.0}, {250.0, 43.5}} <AX element pid: 31310, elementOrHash.elementID: 4306062672.56>
+                  Button, 0x102e7b5c0, {{576.0, 210.0}, {250.0, 43.5}}, label: '原文件' <AX element pid: 31310, elementOrHash.elementID: 4306063584.71>
+                Other, 0x102e7b270, {{576.0, 253.5}, {250.0, 8.0}} <AX element pid: 31310, elementOrHash.elementID: 4306118464.57>
+                Cell, 0x102e79320, {{576.0, 261.5}, {250.0, 43.5}} <AX element pid: 31310, elementOrHash.elementID: 4306074240.58>
+                  Button, 0x102e796b0, {{576.0, 261.5}, {250.0, 43.5}}, label: '导出' <AX element pid: 31310, elementOrHash.elementID: 4306074880.72>
+                Other, 0x102e79d90, {{576.0, 305.0}, {250.0, 0.5}} <AX element pid: 31310, elementOrHash.elementID: 4306123856.59>
+                  Other, 0x102e7a110, {{576.0, 305.0}, {250.0, 0.5}} <AX element pid: 31310, elementOrHash.elementID: 4306124368.73>
+                    Other, 0x102e7a470, {{576.0, 305.0}, {250.0, 0.5}} <AX element pid: 31310, elementOrHash.elementID: 4306124880.84>
+                Cell, 0x102e76280, {{576.0, 305.5}, {250.0, 43.5}} <AX element pid: 31310, elementOrHash.elementID: 4306084656.60>
+                  Button, 0x102e78c30, {{576.0, 305.5}, {250.0, 43.5}}, label: '工具箱' <AX element pid: 31310, elementOrHash.elementID: 4306085296.74>
+                Other, 0x102e7aef0, {{576.0, 349.0}, {250.0, 0.5}} <AX element pid: 31310, elementOrHash.elementID: 4306126576.61>
+                  Other, 0x102e7a810, {{576.0, 349.0}, {250.0, 0.5}} <AX element pid: 31310, elementOrHash.elementID: 4306127088.75>
+                    Other, 0x102e7ab90, {{576.0, 349.0}, {250.0, 0.5}} <AX element pid: 31310, elementOrHash.elementID: 4306127600.85>
+                Cell, 0x102e7b920, {{576.0, 349.5}, {250.0, 43.5}} <AX element pid: 31310, elementOrHash.elementID: 4306095408.62>
+                  Button, 0x102e7bc80, {{576.0, 349.5}, {250.0, 43.5}}, label: '退出登录' <AX element pid: 31310, elementOrHash.elementID: 4306096048.76>
+                Other, 0x102e7bfe0, {{576.0, 393.0}, {250.0, 0.5}} <AX element pid: 31310, elementOrHash.elementID: 4306129808.63>
+                  Other, 0x102e7c370, {{576.0, 393.0}, {250.0, 0.5}} <AX element pid: 31310, elementOrHash.elementID: 4306130320.77>
+                    Other, 0x102e7c6e0, {{576.0, 393.0}, {250.0, 0.5}} <AX element pid: 31310, elementOrHash.elementID: 4306130832.86>
+                Cell, 0x102e7ca50, {{576.0, 393.5}, {250.0, 43.5}} <AX element pid: 31310, elementOrHash.elementID: 4306105600.64>
+                  Button, 0x102e7cdc0, {{576.0, 393.5}, {250.0, 43.5}}, identifier: 'app.version', label: '版本 0.1.74 · 构建 75', Disabled <AX element pid: 31310, elementOrHash.elementID: 4306106240.78>
+                Other, 0x102e7d130, {{793.0, 81.5}, {30.0, 344.5}}, label: 'Vertical scroll bar, 1 page', value: 0% <AX element pid: 31310, elementOrHash.elementID: 4307273472.65>
+                  Other, 0x102e7d4a0, {{820.0, 84.5}, {3.0, 338.5}} <AX element pid: 31310, elementOrHash.elementID: 4306993184.79>
+                Other, 0x102e7d800, {{576.0, 393.0}, {250.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0% <AX element pid: 31310, elementOrHash.elementID: 4307299152.66>
+                  Other, 0x102e7e240, {{579.0, 420.0}, {244.0, 3.0}} <AX element pid: 31310, elementOrHash.elementID: 4306986656.80>
+                Other, 0x102e7e5c0, {{793.0, 81.5}, {30.0, 344.5}}, label: 'Vertical scroll bar, 1 page', value: 0% <AX element pid: 31310, elementOrHash.elementID: 4307273472.65>
+                  Other, 0x102e7e960, {{820.0, 84.5}, {3.0, 338.5}} <AX element pid: 31310, elementOrHash.elementID: 4306993184.79>
+                Other, 0x102e7ecf0, {{576.0, 393.0}, {250.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0% <AX element pid: 31310, elementOrHash.elementID: 4307299152.66>
+                  Other, 0x102e7f070, {{579.0, 420.0}, {244.0, 3.0}} <AX element pid: 31310, elementOrHash.elementID: 4306986656.80>

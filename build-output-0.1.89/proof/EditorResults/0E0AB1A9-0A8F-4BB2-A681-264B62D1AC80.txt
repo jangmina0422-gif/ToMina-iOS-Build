@@ -1,0 +1,4 @@
+Query chain:
+ →Find: Target Application 'com.mina.tomina'
+  ↪︎Find: Descendants matching type Alert
+    ↪︎Find: Elements matching predicate '"提示" IN identifiers'
